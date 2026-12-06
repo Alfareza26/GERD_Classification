@@ -172,3 +172,5 @@ backend/model/**/*.hdf5
 # Generated Prediction Exports / Batch Data
 backend/hasil_prediksi_rapidminer.csv
 hasil_prediksi_*.csv
+
+.opencode
