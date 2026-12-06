@@ -173,4 +173,8 @@ backend/model/**/*.hdf5
 backend/hasil_prediksi_rapidminer.csv
 hasil_prediksi_*.csv
 
-.opencode
+# ==============================================================================
+# 6. OpenCode / AI Tooling (Local Development)
+# ==============================================================================
+.opencode/
+skills-lock.json
