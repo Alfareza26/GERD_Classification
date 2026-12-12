@@ -1,5 +1,5 @@
 // lib/api.ts
-// Format respons & komunikasi API backend FastAPI GERDGuard (EfficientNetB5 + Image Type Gate B4 + Grad-CAM)
+// Format respons & komunikasi API backend GERDGuard (Rust/Axum + EfficientNetB5 + Image Type Gate B4 + Grad-CAM)
 
 export type Label = "GERD" | "GERD_Normal" | "Normal";
 
@@ -179,7 +179,7 @@ function errorMessage(body: any, status: number): string {
 }
 
 /**
- * Mengirim gambar ke endpoint POST /predict backend FastAPI menggunakan FormData.
+ * Mengirim gambar ke endpoint POST /predict backend Rust (Axum) menggunakan FormData.
  */
 export async function predict(file: File): Promise<PredictionResult> {
   const form = new FormData();
